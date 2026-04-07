@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CO.SO (Cocktails & Socials)</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b') no-repeat center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 60px;
+            margin: 0;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        nav {
+            background: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f39c12;
+        }
+
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #222;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .contact {
+            background: #000;
+        }
+
+        footer {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CO.SO<br> Cocktails & Socials</h1>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to CO.SO (Cocktails & Socials), Nagpur’s premium rooftop lounge.
+        Enjoy great vibes, handcrafted cocktails, and unforgettable nights with live music.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Rooftop Seating</h3>
+            <p>Enjoy stunning city views with a luxurious rooftop experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Outdoor Seating</h3>
+            <p>Relax in our open-air seating area with a vibrant ambiance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Live Music</h3>
+            <p>Experience live performances and DJ nights every week.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong><br>
+        8th floor, Sardar, Plot no 8, Mount Rd,<br>
+        above Max showroom, Mohan Nagar,<br>
+        Nagpur, Maharashtra 440001
+    </p>
+
+    <p><strong>Phone:</strong> 070704 07026</p>
+</section>
+
+<footer>
+    <p>© 2026 CO.SO (Cocktails & Socials) | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
